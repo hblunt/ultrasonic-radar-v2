@@ -1,0 +1,19 @@
+# Keil uVision user-specific files
+*.uvguix.*
+ES.uvguix.holly
+
+# Build outputs
+Objects/
+Listings/
+*.bak
+*.dep
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.tra
+*.htm
+*.lnp
+*.sct
+EventRecorderStub.scvd

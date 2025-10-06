@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext:*)",
+      "Read(//c/Users/holly/OneDrive/Documents/Uni/Embedded Systems/Project - new/**)",
+      "Read(//c/Users/holly/OneDrive/Documents/Uni/Embedded Systems/Project - final/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
